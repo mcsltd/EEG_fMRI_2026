@@ -1,0 +1,4 @@
+# Python 3.11
+mne==1.12.1
+pyedflib==0.1.42
+numpy==2.4.6
